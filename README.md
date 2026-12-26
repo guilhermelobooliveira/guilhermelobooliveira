@@ -31,6 +31,15 @@ Atuo na sustentação e administração de ambientes SAP Basis, com experiência
 
 Projetos educacionais desenvolvidos com assistência de IA, sem integração com ambientes reais e sem dados de clientes ou empregadores.
 
+## Novos projetos SAP Basis e Security
+
+- [Revisão didática de acessos](https://github.com/guilhermelobooliveira/revisao-acessos-sap): análise de permissões e conflitos fictícios.
+- [Painel de transportes](https://github.com/guilhermelobooliveira/painel-transportes-sap): análise de registros de importação fictícios, inspirada no STMS.
+- [Inventário de certificados](https://github.com/guilhermelobooliveira/inventario-certificados-sap): acompanhamento de vencimentos com inventário simulado.
+- [Capacidade e housekeeping](https://github.com/guilhermelobooliveira/capacidade-housekeeping-sap): tendências e pontos de revisão com métricas fictícias.
+
+Projetos demonstrativos desenvolvidos com assistência de IA. Funcionam offline e não se conectam a ambientes SAP reais.
+
 ## Contato
 
 [LinkedIn](https://www.linkedin.com/in/guilhermelobodeoliveira/) · Campinas, SP
