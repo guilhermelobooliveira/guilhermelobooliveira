@@ -25,8 +25,8 @@ Atuo na sustentação e administração de ambientes SAP Basis, com experiência
 
 ## Mais projetos do portfólio
 
-- [Analisador de Jobs Basis](https://github.com/guilhermelobooliveira/analisador-jobs-basis): visualização e análise local de execuções fictícias, com importação CSV e filtros.
-- [Simulador de Triagem de Incidentes](https://github.com/guilhermelobooliveira/simulador-triagem-incidentes): exercício de priorização com matriz ilustrativa configurável.
+- [Analisador de Jobs Basis](https://github.com/guilhermelobooliveira/analisador-jobs-basis): visualização e análise local de execuções fictícias, com importação CSV e filtros. [Testar online](https://pages.toqi.life/p/7rd3t6a7q3ie5hg4a7k6xcbvr4).
+- [Simulador de Triagem de Incidentes](https://github.com/guilhermelobooliveira/simulador-triagem-incidentes): exercício de priorização com matriz ilustrativa configurável. [Testar online](https://pages.toqi.life/p/b7bs6abuhiq5r3bov6gcuublyi).
 - [Playbooks SAP Basis](https://github.com/guilhermelobooliveira/playbooks-sap-basis): guias didáticos de triagem e passagem de turno, com exemplo sintético.
 
 Projetos educacionais desenvolvidos com assistência de IA, sem integração com ambientes reais e sem dados de clientes ou empregadores.
