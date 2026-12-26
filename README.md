@@ -40,6 +40,13 @@ Projetos educacionais desenvolvidos com assistência de IA, sem integração com
 
 Projetos demonstrativos desenvolvidos com assistência de IA. Funcionam offline e não se conectam a ambientes SAP reais.
 
+## Caso técnico e apresentação do portfólio
+
+- [Caso fictício: triagem de job cancelado](https://github.com/guilhermelobooliveira/playbooks-sap-basis/blob/main/exemplos/caso-triagem-job.md): exemplo de análise inicial, impacto, evidências e escalonamento.
+- [Guia para apresentar os projetos](https://github.com/guilhermelobooliveira/playbooks-sap-basis/blob/main/docs/guia-apresentacao-portfolio.md): objetivos, regras e limites para entrevistas.
+
+O caso é fictício e os projetos são didáticos, com apoio de IA; não representam incidentes reais ou implantação em produção.
+
 ## Contato
 
 [LinkedIn](https://www.linkedin.com/in/guilhermelobodeoliveira/) · Campinas, SP
