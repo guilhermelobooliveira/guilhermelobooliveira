@@ -28,6 +28,13 @@ Atuo com sustentação e administração de ambientes SAP Basis na TIVIT, em ope
 
 Outros estudos: [Verificador demonstrativo de conflitos SoD](https://github.com/guilhermelobooliveira/sap-security-sod-checker) e [Simulador de Triagem de Incidentes](https://github.com/guilhermelobooliveira/simulador-triagem-incidentes).
 
+### Projetos de estudo em Java
+
+- [**Controle de estoque em Java**](https://github.com/guilhermelobooliveira/controle-estoque-java) — cadastro de produtos e movimentações, com persistência local.
+- [**Chamados de TI em Java**](https://github.com/guilhermelobooliveira/chamados-ti-java) — registro e acompanhamento de chamados, com persistência local.
+
+Projetos pessoais atuais, criados com apoio de IA e inspirados em conteúdos da minha graduação em ADS na FMU. Não são trabalhos oficiais nem foram entregues à instituição.
+
 > **Transparência:** os projetos de portfólio são estudos demonstrativos elaborados com assistência de IA e dados, ambientes, contas, regras, jobs e eventos fictícios. Eles não se conectam ao SAP nem a ambientes de empregadores ou clientes, não implementam controles produtivos e não representam experiência profissional em desenvolvimento Python ou SAP Security.
 
 ## Formação e certificação
