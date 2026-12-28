@@ -12,20 +12,21 @@ Atuo com sustentação e administração de ambientes SAP Basis na TIVIT, em ope
 - Ambientes Red Hat Enterprise Linux e Windows Server; processos ITIL de incidentes, mudanças e problemas.
 - Leitura de código ABAP e análise de erros.
 
-## Portfólio SAP
+## Projetos em destaque
 
 ### SAP Basis e operações
 
-- [**Painel demonstrativo de monitoramento Basis**](https://github.com/guilhermelobooliveira/monitoramento-basis-demo) — interface local e responsiva para explorar indicadores fictícios de CPU, memória e disco, alertas ilustrativos e uma tabela de jobs. [Abrir demonstração online](https://pages.toqi.life/p/btkovpernwqohv5rztws6xzwbm).
-- [**Playbooks SAP Basis**](https://github.com/guilhermelobooliveira/playbooks-sap-basis) — guias didáticos de triagem e passagem de turno, com exemplos sintéticos.
-- [**Analisador de Jobs Basis**](https://github.com/guilhermelobooliveira/analisador-jobs-basis) — análise local de execuções fictícias, com importação de CSV e filtros.
-- [**Simulador de Triagem de Incidentes**](https://github.com/guilhermelobooliveira/simulador-triagem-incidentes) — exercício de priorização baseado em matriz ilustrativa configurável.
-- [**Painel de Transportes SAP**](https://github.com/guilhermelobooliveira/painel-transportes-sap) — valida e analisa um inventário CSV fictício de eventos inspirado em STMS; sinaliza, entre outros exemplos, códigos de retorno e possíveis inconsistências de ordem. Não executa importações.
+- [**Painel demonstrativo de monitoramento Basis**](https://github.com/guilhermelobooliveira/monitoramento-basis-demo) — indicadores, alertas e jobs ilustrativos. [Abrir demonstração online](https://pages.toqi.life/p/btkovpernwqohv5rztws6xzwbm).
+- [**Analisador de Jobs Basis**](https://github.com/guilhermelobooliveira/analisador-jobs-basis) — leitura local de CSV fictício, filtros e indicadores de execuções.
+- [**Laboratório de filas RFC**](https://github.com/guilhermelobooliveira/laboratorio-filas-rfc-sap) — exercício de triagem de cenários fictícios inspirado em SM58, SMQ1 e SMQ2, sem executar operações SAP.
+- [**Playbooks SAP Basis**](https://github.com/guilhermelobooliveira/playbooks-sap-basis) — guias didáticos para triagem de incidentes e passagem de turno.
+- [**Painel de Transportes SAP**](https://github.com/guilhermelobooliveira/painel-transportes-sap) — análise offline de inventário fictício inspirado em STMS; não executa importações.
 
-### Estudos demonstrativos de SAP Security
+### Estudo demonstrativo de SAP Security
 
-- [**Revisão demonstrativa de acessos SAP**](https://github.com/guilhermelobooliveira/sap-security-access-review) — lê dados sintéticos locais e gera sinais para revisão humana, como conta bloqueada/expirada, ausência de login, inatividade e role sensível configurada.
-- [**Verificador demonstrativo de conflitos SoD**](https://github.com/guilhermelobooliveira/sap-security-sod-checker) — expande atribuições fictícias de usuário a papel e permissões, compara pares de conflito configurados e gera relatório em Markdown ou JSON.
+- [**Revisão demonstrativa de acessos SAP**](https://github.com/guilhermelobooliveira/sap-security-access-review) — análise de dados sintéticos que gera sinais para revisão humana.
+
+Outros estudos: [Verificador demonstrativo de conflitos SoD](https://github.com/guilhermelobooliveira/sap-security-sod-checker) e [Simulador de Triagem de Incidentes](https://github.com/guilhermelobooliveira/simulador-triagem-incidentes).
 
 > **Transparência:** os projetos de portfólio são estudos demonstrativos elaborados com assistência de IA e dados, ambientes, contas, regras, jobs e eventos fictícios. Eles não se conectam ao SAP nem a ambientes de empregadores ou clientes, não implementam controles produtivos e não representam experiência profissional em desenvolvimento Python ou SAP Security.
 
@@ -34,6 +35,12 @@ Atuo com sustentação e administração de ambientes SAP Basis na TIVIT, em ope
 - Graduação em Análise e Desenvolvimento de Sistemas; pós-graduação lato sensu em Data Science.
 - Tecnólogo em Redes de Computadores (cursando).
 - **AWS Certified Cloud Practitioner.**
+
+## English summary
+
+SAP Basis consultant with experience supporting SAP environments and critical 24/7 operations. My work includes monitoring, health checks, incident analysis, job management and instance start/stop. I am interested in developing my skills in SAP Security, infrastructure and cloud computing.
+
+The projects linked above are educational demonstrations created with AI assistance and fictional data. They do not connect to SAP or company systems and should not be interpreted as professional software development or SAP Security experience.
 
 ## Contato
 
