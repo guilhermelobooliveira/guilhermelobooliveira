@@ -1,3 +1,7 @@
+# README.md
+
+https://raw.githubusercontent.com/guilhermelobooliveira/guilhermelobiveira/main/README.md
+
 # Guilherme Lobo de Oliveira
 
 **Consultor SAP Basis | Operações SAP | Infraestrutura**
@@ -39,8 +43,9 @@ Projetos pessoais atuais, criados com apoio de IA e inspirados em conteúdos da 
 
 ## Formação e certificação
 
-- Graduação em Análise e Desenvolvimento de Sistemas; pós-graduação lato sensu em Data Science.
-- Tecnólogo em Redes de Computadores (cursando).
+- Graduação em Análise e Desenvolvimento de Sistemas (FMU), concluída em 2022.
+- Pós-graduação lato sensu em Data Science (FMU), concluída em 2025.
+- Tecnólogo em Redes de Computadores (FMU), em andamento.
 - **AWS Certified Cloud Practitioner.**
 
 ## English summary
