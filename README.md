@@ -1,7 +1,3 @@
-# README.md
-
-https://raw.githubusercontent.com/guilhermelobooliveira/guilhermelobiveira/main/README.md
-
 # Guilherme Lobo de Oliveira
 
 **Consultor SAP Basis | Operações SAP | Infraestrutura**
